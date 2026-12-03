@@ -29,7 +29,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">LinguaScan: Photo Translator by Hertz Studio · Effective 23 November 2026</p>
+  <p class="meta">LinguaScan: Photo Translator by Hertz Studio · Effective 3 December 2026</p>
 
   <div class="summary">
     <h2>The short version</h2>
@@ -38,8 +38,8 @@
       <li>The dictionary is built into the app and works <strong>offline</strong>.</li>
       <li>Your search history, saved words and settings are stored <strong>only on your device</strong>.</li>
       <li>Camera images and photos are read <strong>on your device</strong> and are never uploaded or stored.</li>
-      <li>The app goes online only to <strong>download translation language packs</strong> from Google.</li>
-      <li>There are <strong>no ads</strong> in the current version, and we run no server that receives your data.</li>
+      <li>The app goes online only to <strong>download translation language packs</strong>, to load ads and to check which ads are switched on, all from Google.</li>
+      <li>The app is free and shows <strong>ads from Google AdMob</strong>, limited to content suitable for all ages. We run no server that receives your data.</li>
     </ul>
   </div>
 
@@ -95,14 +95,20 @@
     <h2>8. Permissions</h2>
     <ul>
       <li><strong>Camera</strong>: to scan text. You can refuse it and still type, speak or pick a photo.</li>
-      <li><strong>Internet and network state</strong>: to download translation language packs, and to wait for Wi-Fi when you ask it to.</li>
+      <li><strong>Internet and network state</strong>: to download translation language packs (and to wait for Wi-Fi when you ask it to), to load and show ads, to check the consent status with Google and to check which ads are switched on (section 9).</li>
+      <li><strong>Advertising ID</strong>: used by the Google Mobile Ads SDK as described in section 9.</li>
     </ul>
-    <p>The app does not ask for your location, contacts, microphone, storage or advertising ID.</p>
+    <p>The app does not ask for your location, contacts, microphone or storage.</p>
   </section>
 
   <section>
-    <h2>9. Advertising and analytics</h2>
-    <p><strong>The current version of the app shows no ads</strong> and contains no advertising, analytics or crash-reporting code. If we add ads in a future update, we will update this policy before that update is released, and ask for your consent where the law requires it.</p>
+        <h2>9. Advertising (Google AdMob) and analytics</h2>
+    <p>LinguaScan is free and is supported by ads from <strong>Google AdMob</strong> (the Google Mobile Ads SDK): a banner ad in its own space at the bottom of the screen, never over a definition, and an occasional full-screen ad between two word look-ups (never at launch, and at most once every few minutes). The app contains no analytics or crash-reporting code.</p>
+    <p>Every ad request is limited to the <strong>G rating</strong>, so the ads are suitable for all ages. When ads are loaded, the SDK may collect and process information such as your device's advertising ID and app set ID, your IP address (which can indicate an approximate location), device and app information, ad interactions (which ads were shown or tapped) and diagnostic information. Google uses it to deliver and measure ads, limit how often you see the same ad, prevent fraud and, if you allow it, show personalised ads. This information is handled by Google under its own policies, not by us, and is encrypted in transit. Learn more at <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</p>
+    <p><strong>Your choices:</strong> where the law requires it (for example in the EEA, the UK and Switzerland), the app shows Google's consent form before any ad is requested, and you can change your choice later in <em>Settings → Ad privacy choices</em>. You can also reset or delete your advertising ID, or opt out of personalised ads, in your device settings.</p>
+
+    <h3>Which ads are switched on (Firebase Remote Config)</h3>
+    <p>The app does not contain its ad placement codes (AdMob ad unit IDs). It downloads them from <strong>Firebase Remote Config</strong>, a Google service, when it starts (at most about once an hour), so we can switch each kind of ad on or off without an app update. If a code is empty or cannot be downloaded, that kind of ad is simply not shown. To answer, Firebase receives a random Firebase installation ID created for this app, the app's name and version, and basic device settings such as the Android version, language, country and time zone. It does not receive names, contacts, location, the advertising ID or anything typed in the app. Google processes this on our behalf only to provide the service; it is not used for advertising or profiling. You can read more at <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
   </section>
 
   <section>
@@ -117,7 +123,7 @@
 
   <section>
     <h2>12. Security</h2>
-    <p>Your data stays in the app's private storage, which other apps cannot read. Language packs are downloaded over encrypted connections.</p>
+    <p>Your data stays in the app's private storage, which other apps cannot read. Language packs, ad requests and Remote Config requests use encrypted connections (HTTPS).</p>
   </section>
 
   <section>

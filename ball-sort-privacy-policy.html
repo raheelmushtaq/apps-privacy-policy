@@ -25,7 +25,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Ball Sort Puzzle by Hertz Studio · Effective 25 November 2026</p>
+  <p class="meta">Ball Sort Puzzle by Hertz Studio · Effective 3 December 2026</p>
 
   <div class="summary">
     <h2>The short version</h2>
@@ -34,8 +34,8 @@
       <li>We do <strong>not</strong> ask for names, emails, photos, location or any other personal information.</li>
       <li>There are no accounts, chats or ways to talk to other players.</li>
       <li>Your progress is saved only on your device.</li>
-      <li>There are <strong>no ads</strong> and no in-app purchases.</li>
-      <li>The game works offline. The only thing it sends is a short technical crash report (with no personal information) if the game crashes, so we can fix the problem.</li>
+      <li>The game is free and shows <strong>ads from Google AdMob</strong> that are suitable for all ages (rated G), set up for children and never personalised. Reward videos are always optional. There are no in-app purchases.</li>
+      <li>The puzzles work offline. When online, the game loads ads, checks which ads are switched on (Firebase Remote Config) and, if it crashes, sends a short technical crash report (with no personal information) so we can fix the problem.</li>
     </ul>
   </div>
 
@@ -53,7 +53,7 @@
       <li>precise or approximate location;</li>
       <li>the device's advertising ID (the app is built so that it cannot read it).</li>
     </ul>
-    <p>We do not run our own servers and do not use analytics or tracking tools. The only information that leaves the device is a technical crash report if the game crashes (see section 5).</p>
+    <p>We do not run our own servers and do not use analytics or tracking tools. Information leaves the device only to show ads and check which ads are switched on (section 4), and to send a technical crash report if the game crashes (section 5).</p>
   </section>
 
   <section>
@@ -70,9 +70,25 @@
   </section>
 
   <section>
-    <h2>4. Advertising</h2>
-    <p>The current version of Ball Sort Puzzle shows no ads. The advertising code in the app is switched off, so no ad is ever requested, Google's consent form is never shown, and Google AdMob receives no information from the game. There are no reward videos.</p>
-    <p>If we switch ads on in a future update, we will update this policy before that update is released. Any ads would come from Google AdMob, which is certified for apps for children under Google Play's Families policy, and every ad request would be marked as child-directed (COPPA) and under the age of consent (EU and UK GDPR), limited to family-safe (G-rated) content, never personalised, and would not use the advertising ID.</p>
+        <h2>4. Advertising (Google AdMob)</h2>
+    <p>Ball Sort Puzzle is free to play and is supported by ads from <strong>Google AdMob</strong> (the Google Mobile Ads SDK):</p>
+    <ul>
+      <li>a banner ad on the level-select screen, in its own space below the levels;</li>
+      <li>an occasional full-screen ad at a natural break between levels, never in the middle of a puzzle;</li>
+      <li>optional reward videos that you choose to watch, for example for an extra tube or a hint. A reward is given only if the video is watched to the end, and the game can always be played without them.</li>
+    </ul>
+    <p>Google AdMob is certified for use in apps for children under Google Play's Families policy. Every ad request from the game is set up for children, for every player:</p>
+    <ul>
+      <li>marked as <strong>child-directed</strong> (US COPPA) and as coming from a user <strong>under the age of consent</strong> (EU and UK GDPR);</li>
+      <li>limited to the <strong>G rating</strong>, so every ad is suitable for all ages;</li>
+      <li><strong>never personalised</strong>: no interest-based ads, remarketing or cross-app tracking;</li>
+      <li>the game <strong>does not read the advertising ID</strong> (the permission is removed from the app).</li>
+    </ul>
+    <p>To deliver these ads, limit how often they appear, measure them and prevent fraud, Google may process limited technical information such as the IP address (which can indicate the approximate region), basic device and app information, and whether an ad was shown or tapped. Google handles this under its own policies and the rules for child-directed requests; we do not receive it. You can read more at <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</p>
+    <p>Google's consent tool is told that every player is under the age of consent, so a consent form is not normally shown. If it is ever required where you live, the choice can be changed in <em>Settings → Ad privacy choices</em> (this entry appears only when it is needed). Ads stay non-personalised whatever is chosen.</p>
+
+    <h3>Which ads are switched on (Firebase Remote Config)</h3>
+    <p>The app does not contain its ad placement codes (AdMob ad unit IDs). It downloads them from <strong>Firebase Remote Config</strong>, a Google service, when it starts (at most about once an hour), so we can switch each kind of ad on or off without an app update. If a code is empty or cannot be downloaded, that kind of ad is simply not shown. To answer, Firebase receives a random Firebase installation ID created for this app, the app's name and version, and basic device settings such as the Android version, language, country and time zone. It does not receive names, contacts, location, the advertising ID or anything typed in the app, and nothing in it identifies a child. Google processes this on our behalf only to provide the service; it is not used for advertising or profiling. You can read more at <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
   </section>
 
   <section>
@@ -90,7 +106,7 @@
     <h2>6. Notifications and permissions</h2>
     <ul>
       <li><strong>Notifications (optional):</strong> after a few wins the game asks once whether you would like a daily reminder. If you say yes and Android allows it, the app shows one notification in the evening when the daily puzzle hasn't been played. The reminder is scheduled on the device; nothing is sent to us. You can turn it off in Settings at any time.</li>
-      <li><strong>Internet and network state:</strong> used only to send crash reports (section 5). It is also declared for advertising, which is switched off in this version.</li>
+      <li><strong>Internet and network state:</strong> used to load and show ads, to check the consent status with Google and which ads are switched on (section 4), and to send crash reports (section 5).</li>
       <li><strong>Vibration:</strong> for haptic feedback, which you can turn off in Settings.</li>
     </ul>
     <p>The app does not use the camera, microphone, contacts, storage or location.</p>
@@ -99,12 +115,12 @@
   <section>
     <h2>7. In-app purchases and links</h2>
     <p>Ball Sort Puzzle has no in-app purchases. Coins are earned by playing and cannot be bought with real money.</p>
-    <p>There are no links that leave the app. This privacy policy and the terms are stored inside the app, and links in them are switched off.</p>
+    <p>Apart from ads, which may open a web page or Google Play if tapped, there are no links that leave the app. This privacy policy and the terms are stored inside the app, and links in them are switched off.</p>
   </section>
 
   <section>
     <h2>8. Children's privacy</h2>
-    <p>We designed Ball Sort Puzzle so that children can play without sharing personal information. We do not knowingly collect personal information from anyone, including children under 13 (or the minimum age in your country). Crash reports contain only technical information and nothing that identifies a child. If you are a parent or guardian and believe information about your child has reached us, please contact us and we will delete it promptly.</p>
+    <p>We designed Ball Sort Puzzle so that children can play without sharing personal information. We do not knowingly collect personal information from anyone, including children under 13 (or the minimum age in your country). Ads are child-directed, rated G and never personalised (section 4), and crash reports contain only technical information and nothing that identifies a child. If you are a parent or guardian and believe information about your child has reached us, please contact us and we will delete it promptly.</p>
   </section>
 
   <section>
@@ -114,7 +130,7 @@
 
   <section>
     <h2>10. Security</h2>
-    <p>Game data stays in the app's private storage on your device, which other apps cannot read. We do not transmit it anywhere. Crash reports are sent to Google over an encrypted connection (HTTPS).</p>
+    <p>Game data stays in the app's private storage on your device, which other apps cannot read. We do not transmit it anywhere. Ad requests, Remote Config requests and crash reports are sent to Google over encrypted connections (HTTPS).</p>
   </section>
 
   <section>

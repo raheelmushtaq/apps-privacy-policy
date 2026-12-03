@@ -26,16 +26,16 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Math Quest by Hertz Studio · Effective 25 November 2026 · Last updated 25 November 2026</p>
+  <p class="meta">Math Quest by Hertz Studio · Effective 25 November 2026 · Last updated 3 December 2026</p>
 
   <div class="summary">
     <h2>The short version</h2>
     <ul>
       <li>Math Quest is a family-friendly arithmetic puzzle game for <strong>players of all ages, including children</strong>.</li>
-      <li>There are <strong>no accounts, no sign-in, no ads and no in-app purchases</strong>. We do not ask for or collect your name, email, photos, contacts or location.</li>
+      <li>There are <strong>no accounts, no sign-in and no in-app purchases</strong>. The game shows <strong>ads that are suitable for all ages</strong> (rated G), set up for children and never personalised. We do not ask for or collect your name, email, photos, contacts or location.</li>
       <li>Your progress, items and settings are saved <strong>only on your device</strong>. We do not run any servers and we never receive this data.</li>
       <li>If the app crashes, an <strong>anonymous crash report</strong> is sent to Google Firebase Crashlytics so we can fix the problem. It contains technical details only, never your progress or anything you type.</li>
-      <li>The app does not use the Advertising ID and has no analytics or tracking.</li>
+      <li>The app does not use the Advertising ID and has no analytics or tracking. It checks which ads are switched on with Google Firebase Remote Config.</li>
       <li>Your use of the app is also covered by our <a href="terms-and-conditions/math-quest-terms-and-conditions.html">Terms and Conditions</a>.</li>
     </ul>
   </div>
@@ -71,27 +71,35 @@
 
   <section>
     <h2>4. Information we do not collect</h2>
-    <p>We, the developer, do not collect or store personal information from the app. The app does not ask for your name, email address, phone number, photos, contacts or location. There are no accounts, chats or ways to contact other players. There are no ads, and the app uses no analytics or advertising service.</p>
+    <p>We, the developer, do not collect or store personal information from the app. The app does not ask for your name, email address, phone number, photos, contacts or location. There are no accounts, chats or ways to contact other players. The app uses no analytics service. Ads are shown by Google AdMob as described in section 6.</p>
   </section>
 
   <section>
     <h2>5. Permissions</h2>
     <ul>
-      <li><strong>Internet</strong>: used only to send crash reports. Every puzzle, including the Daily Challenge and Endless Mode, plays offline.</li>
+      <li><strong>Internet</strong>: used to load and show ads, to check which ads are switched on (section 6) and to send crash reports. Every puzzle, including the Daily Challenge and Endless Mode, plays offline.</li>
       <li><strong>Vibration</strong>: for haptic feedback, which you can turn off in Settings.</li>
     </ul>
     <p>The app does not request the Advertising ID (<code>AD_ID</code>), camera, microphone, contacts, photos, files or location.</p>
   </section>
 
   <section>
-    <h2>6. No ads and no in-app purchases</h2>
-    <p>Math Quest shows no ads and has no in-app purchases. Coins, gems and cosmetics are earned by playing and cannot be bought with real money.</p>
+        <h2>6. Advertising (Google AdMob) and in-app purchases</h2>
+    <p>Math Quest is free to play and is supported by ads from <strong>Google AdMob</strong> (the Google Mobile Ads SDK): a banner at the bottom of the main screens (never on the puzzle screen) and an occasional full-screen ad when you start a new level, at most once every few minutes and never in the middle of a puzzle. There are no reward videos.</p>
+    <p>Google AdMob is certified for use in apps for children under Google Play's Families policy. Every ad request is marked as <strong>child-directed</strong> (US COPPA) and as coming from a user <strong>under the age of consent</strong> (EU and UK GDPR), and is limited to the <strong>G rating</strong>, so every ad is suitable for all ages. Ads are never personalised, no interest-based ads or remarketing are used, and the app does not read the Advertising ID. Because every player is treated as under the age of consent, no consent form is shown.</p>
+    <p>To deliver these ads, limit how often they appear, measure them and prevent fraud, Google may process limited technical information such as the IP address (which can indicate the approximate region), basic device and app information, and whether an ad was shown or tapped. Google handles this under its own policies and the rules for child-directed requests; we do not receive it. You can read more at <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</p>
+
+    <h3>Which ads are switched on (Firebase Remote Config)</h3>
+    <p>The app does not contain its ad placement codes (AdMob ad unit IDs). It downloads them from <strong>Firebase Remote Config</strong>, a Google service, when it starts (at most about once an hour), so we can switch each kind of ad on or off without an app update. If a code is empty or cannot be downloaded, that kind of ad is simply not shown. To answer, Firebase receives a random Firebase installation ID created for this app, the app's name and version, and basic device settings such as the Android version, language, country and time zone. It does not receive names, contacts, location, the advertising ID or anything typed in the app, and nothing in it identifies a child. Google processes this on our behalf only to provide the service; it is not used for advertising or profiling. You can read more at <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+
+    <h3>In-app purchases</h3>
+    <p>Math Quest has no in-app purchases. Coins, gems and cosmetics are earned by playing and cannot be bought with real money.</p>
   </section>
 
   <section>
     <h2>7. Children's privacy</h2>
     <p>Math Quest is designed for players of all ages, including children under 13. We follow child privacy rules, including the Children's Online Privacy Protection Act (COPPA), the GDPR's rules for children and the Google Play Families Policy.</p>
-    <p>We do not collect, request, store or share personal information from children or any other players. Game progress and settings stay on the device. The only information that leaves the device is the anonymous crash report described in section 3, which is used solely to support the internal operation of the app (finding and fixing crashes).</p>
+    <p>We do not collect, request, store or share personal information from children or any other players. Game progress and settings stay on the device. Information leaves the device only for child-directed, G-rated ads and the check of which ads are switched on (section 6), and for the anonymous crash report described in section 3, which is used solely to find and fix crashes.</p>
     <p>If you have questions about your child's privacy, contact us at <a href="mailto:raheelmushtaq41@gmail.com">raheelmushtaq41@gmail.com</a>.</p>
   </section>
 
@@ -102,7 +110,7 @@
 
   <section>
     <h2>9. Security</h2>
-    <p>Game data stays in the app's private storage on your device, protected by Android's app sandbox so other apps cannot read it. Crash reports are sent to Google over encrypted connections (HTTPS).</p>
+    <p>Game data stays in the app's private storage on your device, protected by Android's app sandbox so other apps cannot read it. Ad requests, Remote Config requests and crash reports are sent to Google over encrypted connections (HTTPS).</p>
   </section>
 
   <section>

@@ -13,15 +13,15 @@
 </head>
 <body>
   <h1>Privacy Policy for Skill Assessments</h1>
-  <p><strong>Last updated:</strong> November 23, 2026</p>
+  <p><strong>Last updated:</strong> December 3, 2026</p>
   <p>This Privacy Policy explains how the Android app <strong>Skill Assessments</strong> (package <code>com.app.skillassessments</code>, "the app"), published by <strong>Hertz Studio</strong> ("we", "us"), handles information. If you have any questions, contact us at <a href="mailto:raheelmushtaq41@gmail.com">raheelmushtaq41@gmail.com</a>.</p>
 
   <h2>Summary</h2>
   <ul>
     <li>There are no accounts, no sign-up and no login. We do not ask for your name, email, phone number, photos, contacts or location.</li>
     <li>Quizzes and study notes are built into the app. Your answers and scores are not sent to us.</li>
-    <li>We do not run our own servers and we do not use any analytics or crash-reporting service.</li>
-    <li>The app is free and supported by ads from Google AdMob. Google may collect some device information to show and measure ads, as described below.</li>
+    <li>We do not run our own servers and we do not use any analytics or crash-reporting service. The app checks which ads are switched on with Google Firebase Remote Config.</li>
+    <li>The app is free and supported by ads from Google AdMob, limited to content suitable for all ages (rated G). Google may collect some device information to show and measure ads, as described below.</li>
   </ul>
 
   <h2>1. Information stored on your device</h2>
@@ -48,10 +48,13 @@
     <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a></li>
     <li><a href="https://policies.google.com/technologies/ads">How Google uses advertising data</a></li>
   </ul>
+  <p>Every ad request is limited to the <strong>G rating</strong>, so the ads are suitable for all ages. Full-screen ads appear only at natural breaks, such as after a quiz result, and at most once every few minutes.</p>
   <p>Tapping an ad may open a web page or another app, such as Google Play. Those are run by the advertiser or by Google under their own privacy policies.</p>
-
+    <h3>Which ads are switched on (Firebase Remote Config)</h3>
+    <p>The app does not contain its ad placement codes (AdMob ad unit IDs). It downloads them from <strong>Firebase Remote Config</strong>, a Google service, when it starts (at most about once an hour), so we can switch each kind of ad on or off without an app update. If a code is empty or cannot be downloaded, that kind of ad is simply not shown. To answer, Firebase receives a random Firebase installation ID created for this app, the app's name and version, and basic device settings such as the Android version, language, country and time zone. It does not receive names, contacts, location, the advertising ID or anything typed in the app. Google processes this on our behalf only to provide the service; it is not used for advertising or profiling. You can read more at <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
   <h2>3. Your choices</h2>
   <ul>
+    <li><strong>Consent:</strong> where the law requires it (for example in the EEA, the UK and Switzerland), the app shows Google's consent form before any ad is requested. You can change your choice later from the ⋮ menu on the Home screen → <em>Ad privacy choices</em> (shown only where it is required).</li>
     <li><strong>Advertising ID:</strong> you can reset or delete your advertising ID, or opt out of personalised ads, in your device settings (on most devices: Settings → Privacy → Ads, or Settings → Google → Ads). You can also manage Google ad personalisation at <a href="https://myadcenter.google.com">myadcenter.google.com</a>.</li>
     <li><strong>Deleting data:</strong> clear the app's storage or uninstall the app to remove everything it stored on your device.</li>
   </ul>
@@ -65,7 +68,7 @@
 
   <h2>6. Permissions</h2>
   <ul>
-    <li><strong>Internet and network state:</strong> used to load ads and the few online quiz images. Quizzes and study notes work without a connection.</li>
+    <li><strong>Internet and network state:</strong> used to load ads, to check the consent status with Google and which ads are switched on (Firebase Remote Config), and to load the few online quiz images. Quizzes and study notes work without a connection.</li>
     <li><strong>Advertising ID:</strong> used by the Google Mobile Ads SDK as described above.</li>
   </ul>
   <p>The app does not request camera, microphone, contacts, photos, files or location permissions.</p>

@@ -29,7 +29,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">QR Barcode Scanner &amp; Generator by Hertz Studio · Effective 21 November 2026</p>
+  <p class="meta">QR Barcode Scanner &amp; Generator by Hertz Studio · Effective 3 December 2026</p>
 
   <div class="summary">
     <h2>The short version</h2>
@@ -38,7 +38,7 @@
       <li>Your scan and create history is saved <strong>only on your device</strong>, and you can delete it at any time.</li>
       <li>There are no accounts and we don't ask for your name, email or location.</li>
       <li>When the app crashes, an anonymous crash report is sent to Google Firebase Crashlytics so we can fix it.</li>
-      <li>There are <strong>no ads</strong> in the current version.</li>
+      <li>The app is free and shows <strong>ads from Google AdMob</strong>, limited to content suitable for all ages.</li>
     </ul>
   </div>
 
@@ -66,7 +66,7 @@
 
   <section>
     <h2>4. Information sent to Google</h2>
-    <p>The app uses two Google services. Neither receives your codes, your history or your images.</p>
+    <p>The app uses the Google services below. None of them receives your codes, your history or your images.</p>
     <ul>
       <li><strong>Firebase Crashlytics</strong>: if the app crashes, it sends a crash report so we can find and fix the problem. A report contains the error details (stack trace), the app version, the device model, Android version, available memory and disk space, the state of the app at the time (for example screen orientation) and random installation identifiers that count how many installs are affected. These identifiers do not reveal who you are. Google keeps crash data for 90 days.</li>
       <li><strong>Google ML Kit</strong> (the code reader): may send Google anonymous diagnostics such as the device model, Android version, app version, how fast scanning runs and error codes, together with a random per-installation identifier. It does not send images or what a code contains.</li>
@@ -84,14 +84,20 @@
     <h2>6. Permissions</h2>
     <ul>
       <li><strong>Camera</strong>: to scan codes. You can refuse it and still scan from your gallery or create codes.</li>
-      <li><strong>Internet and network state</strong>: to send crash reports and ML Kit diagnostics.</li>
+      <li><strong>Internet and network state</strong>: to load and show ads, to check the consent status with Google and which ads are switched on (section 7), and to send crash reports and ML Kit diagnostics.</li>
+      <li><strong>Advertising ID</strong>: used by the Google Mobile Ads SDK as described in section 7.</li>
     </ul>
     <p>The app does not ask for your location, contacts, calendar, microphone or storage. Adding a contact or an event opens your own contacts or calendar app, where you decide whether to save it.</p>
   </section>
 
   <section>
-    <h2>7. Advertising</h2>
-    <p><strong>The current version of the app shows no ads</strong> and contains no advertising code. If we add ads in a future update, we will update this policy before that update is released, and ask for your consent where the law requires it.</p>
+        <h2>7. Advertising (Google AdMob)</h2>
+    <p>QR Barcode Scanner &amp; Generator is free and is supported by ads from <strong>Google AdMob</strong> (the Google Mobile Ads SDK): banner ads in their own space on screens such as Home, History and the code-creation screens, never over the camera view, and an occasional full-screen ad after you finish a scan or create a code (at most once every two minutes, never while the scanner is open).</p>
+    <p>Every ad request is limited to the <strong>G rating</strong>, so the ads are suitable for all ages. When ads are loaded, the SDK may collect and process information such as your device's advertising ID and app set ID, your IP address (which can indicate an approximate location), device and app information, ad interactions (which ads were shown or tapped) and diagnostic information. Google uses it to deliver and measure ads, limit how often you see the same ad, prevent fraud and, if you allow it, show personalised ads. This information is handled by Google under its own policies, not by us, and is encrypted in transit. Learn more at <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</p>
+    <p><strong>Your choices:</strong> where the law requires it (for example in the EEA, the UK and Switzerland), the app shows Google's consent form before any ad is requested, and you can change your choice later in <em>Settings → Privacy Settings</em>. You can also reset or delete your advertising ID, or opt out of personalised ads, in your device settings.</p>
+
+    <h3>Which ads are switched on (Firebase Remote Config)</h3>
+    <p>The app does not contain its ad placement codes (AdMob ad unit IDs). It downloads them from <strong>Firebase Remote Config</strong>, a Google service, when it starts (at most about once an hour), so we can switch each kind of ad on or off without an app update. If a code is empty or cannot be downloaded, that kind of ad is simply not shown. To answer, Firebase receives a random Firebase installation ID created for this app, the app's name and version, and basic device settings such as the Android version, language, country and time zone. It does not receive names, contacts, location, the advertising ID or anything typed in the app. Google processes this on our behalf only to provide the service; it is not used for advertising or profiling. You can read more at <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
   </section>
 
   <section>
@@ -106,7 +112,7 @@
 
   <section>
     <h2>10. Security</h2>
-    <p>Your history stays in the app's private storage, which other apps cannot read. Crash reports and diagnostics are sent over encrypted connections.</p>
+    <p>Your history stays in the app's private storage, which other apps cannot read. Crash reports, diagnostics, ad requests and Remote Config requests are sent over encrypted connections.</p>
   </section>
 
   <section>
